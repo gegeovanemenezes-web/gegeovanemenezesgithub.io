@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfólio Profissional - Geovane</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Bem-vindo ao meu Portfólio</h1>
+    <nav>
+      <ul>
+        <li><a href="#sobre">Sobre Mim</a></li>
+        <li><a href="#projetos">Meus Projetos</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+    <button id="toggle-theme">🌙 Modo Escuro</button>
+  </header>
+
+  <main>
+    <section id="sobre">
+      <div class="sobre-container">
+        <img src="geovane.jpeg" alt="Foto de Geovane">
+        <div class="sobre-texto">
+          <h2>Sobre Mim</h2>
+          <p>Sou o unico estudante do polo de são joão do Arraial. 
+            apaixonado por tecnologia.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="projetos">
+      <h2>Meus Projetos</h2>
+      <div id="lista-projetos"></div>
+    </section>
+
+    <section id="contato">
+      <h2>Contato</h2>
+      <form id="form-contato">
+        <label for="nome">NOME:</label>
+        <input type="text" id="nome" name="nome" required>
+
+        <label for="email">E-MAIL:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="mensagem">MENSAGEM:</label>
+        <textarea id="mensagem" name="mensagem" rows="5" required></textarea>
+
+        <button type="submit">Enviar Mensagem</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Geovane - Todos os direitos reservados</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
